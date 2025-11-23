@@ -1,0 +1,21 @@
+body {
+    font-family: Arial;
+    margin: 40px;
+}
+
+h1 {
+    color: #ff4d4d;
+}
+
+input, textarea {
+    width: 300px;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+}
